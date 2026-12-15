@@ -23,6 +23,7 @@ Click a file name to download it. These links always give the newest version.
 - **Scoring** (optional): weighted criteria for what money does not show, such as strategic fit and ease of implementation.
 
 Every file has a **ReadMe** tab, a step-by-step **How To** tab, colour-coded columns (required, optional, if needed, automatic), notes on every column heading, a choice of colour scheme, and protected sheets so only entry cells can be typed in (no password).
+- **Optional cost uplift (reference class forecasting)**: estimates are usually optimistic, so add how far similar projects really overran (e.g. IT projects 27% on average) and see whether the cheapest option still wins.
 
 ## Requirements
 
@@ -44,4 +45,5 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | Version | Date | Notes |
 |---|---|---|
 | 1.0 | December 2026 | First public release |
+| 1.2 | December 2026 | Optional cost uplift per option from reference class forecasting (expected and cautious), with sourced starting points; Summary shows net cost with the uplift and whether the cheapest option changes. |
 | 1.1 | December 2026 | Pre-loaded benefit types with hard/soft classification; revenue counted at gross margin; hard and soft benefits shown on the Summary. |
