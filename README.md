@@ -15,6 +15,7 @@ Click a file name to download it. These links always give the newest version.
 
 ## What it does
 
+- **Benefit types built in**: revenue growth (counted at your gross margin, not gross sales), cost savings and working capital release (hard benefits), cost avoidance and productivity (soft benefits). Add your own.
 - **One table for every cost, benefit and risk**, for every option: one-time or every year, certain or a risk, with start and end years and price escalation.
 - **Risks counted honestly**: a one-time risk (such as a breach) is spread across the years so it is never counted twice.
 - **Summary**: recommendation line, net cost (nominal and NPV), saving against doing nothing, break-even year, Capex/Opex split, risk exposure, rank, and charts.
@@ -43,3 +44,4 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | Version | Date | Notes |
 |---|---|---|
 | 1.0 | December 2026 | First public release |
+| 1.1 | December 2026 | Pre-loaded benefit types with hard/soft classification; revenue counted at gross margin; hard and soft benefits shown on the Summary. |
