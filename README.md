@@ -47,3 +47,4 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | 1.0 | December 2026 | First public release |
 | 1.2 | December 2026 | Optional cost uplift per option from reference class forecasting (expected and cautious), with sourced starting points; Summary shows net cost with the uplift and whether the cheapest option changes. |
 | 1.1 | December 2026 | Pre-loaded benefit types with hard/soft classification; revenue counted at gross margin; hard and soft benefits shown on the Summary. |
+| update | December 2026 | Entry cells are now pale green instead of yellow. |
