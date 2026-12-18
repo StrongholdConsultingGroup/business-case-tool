@@ -1,5 +1,7 @@
 # Business Case Tool (Excel)
 
+**Current version:** 1.3 (2026-12-17). Each file shows its version, release date and what changed on the ReadMe tab (VERSION section).
+
 Compare the full cost of **doing nothing** with up to five options over 1 to 10 years. Certain costs and uncertain risks are put on the same footing as expected values (probability × impact), then compared in today's money (NPV).
 
 A free tool from **[Stronghold Consulting Group](https://strongholdconsulting.group/)**. No macros, any industry, licensed under CC BY 4.0.
@@ -48,3 +50,5 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | 1.2 | December 2026 | Optional cost uplift per option from reference class forecasting (expected and cautious), with sourced starting points; Summary shows net cost with the uplift and whether the cheapest option changes. |
 | 1.1 | December 2026 | Pre-loaded benefit types with hard/soft classification; revenue counted at gross margin; hard and soft benefits shown on the Summary. |
 | update | December 2026 | Entry cells are now pale green instead of yellow. |
+
+| 1.3 | 2026-12-17 | Entry cells are pale green instead of yellow. New VERSION section on the ReadMe (this one). |
